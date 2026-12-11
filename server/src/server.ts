@@ -13,6 +13,7 @@ import { pedidoAdminRoutes } from './routes/pedidoAdmin.routes';
 import { configuracoesRoutes } from './routes/configuracoes.routes';
 import { configLojaRoutes } from './routes/configLoja.routes';
 import { bannerRoutes } from './routes/banner.routes';
+import { operacionalRoutes } from './routes/operacional.routes';
 import { connCiss } from './database/ciss.database.ts';
 import { ensureUploadsRoot, UPLOADS_ROOT } from './services/upload.service';
 
@@ -52,6 +53,7 @@ app.register(pedidoAdminRoutes);
 app.register(configuracoesRoutes);
 app.register(configLojaRoutes);
 app.register(bannerRoutes);
+app.register(operacionalRoutes);
 
 async function start() {
     await app.listen({ host: '0.0.0.0', port: process.env.SERVER_PORT})
